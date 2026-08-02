@@ -9,7 +9,8 @@ elemento foi concebido para comunicar permanência, rigor técnico e aplicação
 conhecimento.
 
 Este documento descreve o **significado** de cada elemento do emblema. Os princípios que
-ele traduz estão no [manifesto](manifesto.md).
+ele traduz estão no [manifesto](manifesto.md); a aplicação em tela — paleta, tipografia e
+uso do emblema na web — está em [`identidade-visual.md`](identidade-visual.md).
 
 ---
 
