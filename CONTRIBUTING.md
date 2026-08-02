@@ -58,12 +58,20 @@ escrita**, antes do primeiro commit dele.
 
 Quem concede o acesso executa, na mesma sessão:
 
-1. proteger a branch `main` contra push direto;
-2. exigir Pull Request com ao menos uma aprovação;
-3. exigir que a verificação de documentação passe antes do merge;
-4. comunicar ao novo Membro a cláusula de cessão de direitos acima;
-5. atualizar o [ADR 0003](docs/decisoes/0003-fluxo-git-hibrido.md) com a data efetiva da
+1. comunicar ao novo Membro a cláusula de cessão de direitos acima;
+2. verificar se a proteção de branch está disponível (ver abaixo) e, se estiver,
+   proteger a `main` contra push direto, exigindo Pull Request com ao menos uma aprovação
+   e a verificação de documentação verde antes do merge;
+3. se não estiver disponível, registrar que o PR obrigatório vale como **acordo entre
+   Membros**, não como regra imposta pela plataforma;
+4. atualizar o [ADR 0003](docs/decisoes/0003-fluxo-git-hibrido.md) com a data efetiva da
    migração.
+
+> **Proteção de branch exige plano pago.** Em repositório privado, o GitHub só permite
+> proteger branches com plano Pro ou em organização com plano equivalente — a API
+> responde `HTTP 403` na conta atual. Enquanto essa condição não for satisfeita, a regra
+> depende de disciplina, não de bloqueio técnico. Detalhes na
+> [correção do ADR 0003](docs/decisoes/0003-fluxo-git-hibrido.md).
 
 ---
 

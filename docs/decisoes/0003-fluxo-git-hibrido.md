@@ -40,6 +40,31 @@ escrita — antes do primeiro commit dele, não depois.
 Quem concede o acesso é responsável por executar a migração na mesma sessão. As etapas
 estão em [`CONTRIBUTING.md`](../../CONTRIBUTING.md).
 
+## Correção (2026-08-02)
+
+> A decisão acima permanece válida. Esta nota corrige um **erro de fato** sobre a
+> viabilidade de um dos passos, descoberto ao verificar a API do GitHub.
+
+**Proteger a branch `main` não é possível hoje.** Repositórios privados exigem plano
+GitHub Pro (ou pertencer a uma organização com plano equivalente) para usar proteção de
+branch — a API responde `HTTP 403` na conta atual.
+
+Isso não invalida o fluxo híbrido nem o gatilho de migração, que são o objeto desta
+decisão. Muda apenas o **mecanismo de imposição**: no segundo regime, o PR obrigatório
+passa a ser acordo entre Membros, não regra imposta pela plataforma.
+
+Para tornar a regra imponível, uma destas condições precisa ser satisfeita antes da
+migração:
+
+- migrar o repositório para uma organização GitHub com plano que inclua proteção de
+  branch;
+- assinar o GitHub Pro na conta atual;
+- tornar o repositório público — descartado, é incompatível com o
+  [ADR 0002](0002-licenca-proprietaria.md).
+
+Os passos executáveis da migração estão em [`CONTRIBUTING.md`](../../CONTRIBUTING.md),
+com essa dependência explicitada.
+
 ## Consequências
 
 - Enquanto durar o regime atual, o histórico da `main` é a única rede de proteção. Isso
