@@ -15,6 +15,7 @@ pergunta abaixo.
 | [`heraldica.md`](heraldica.md) | Significado de cada elemento do emblema oficial |
 | [`identidade-visual.md`](identidade-visual.md) | Como a heráldica vira interface: paleta, tipografia, uso do emblema |
 | [`glossario.md`](glossario.md) | Vocabulário oficial — termos com significado restrito aqui |
+| [`comunicacao.md`](comunicacao.md) | Canais oficiais e o texto com que a Sociedade se apresenta fora daqui |
 
 ## Engenharia — *como se trabalha aqui*
 
@@ -75,6 +76,7 @@ codex-society/
 │   ├── heraldica.md
 │   ├── identidade-visual.md
 │   ├── glossario.md
+│   ├── comunicacao.md
 │   ├── arquitetura.md
 │   ├── roadmap.md
 │   ├── engenharia/
