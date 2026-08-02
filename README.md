@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:020617&height=200&section=header&text=Codex%20Society&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Ecosystem%20Architecture%20%7C%20AI-Native%20Development%20%7C%20OSINT&descSize=16&descAlignY=58&descColor=94a3b8" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:020617&height=200&section=header&text=Codex%20Society&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Arquitetura%20de%20Ecossistemas%20%7C%20Desenvolvimento%20AI-Native%20%7C%20OSINT&descSize=16&descAlignY=58&descColor=94a3b8" width="100%" />
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&width=760&lines=Ex+Codice,+Aedificamus.;Knowledge+Preserved.+Engineering+Applied.;Building+Software.+Building+Knowledge.+Building+Legacy." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&width=760&lines=Ex+Codice,+Aedificamus.;Conhecimento+preservado.+Engenharia+aplicada.;Preservar.+Construir.+Compartilhar." alt="Typing SVG" />
 </a>
 
 <br>
 
-**Knowledge Preserved • Engineering Applied • Legacy Built**
+**Conhecimento preservado • Engenharia aplicada • Legado construído**
 
 </div>
 
@@ -18,115 +18,64 @@
 
 > **Ex Codice, Aedificamus.**
 >
-> *From the codex, we build.*
+> *Do códice nasce aquilo que construímos.*
 
-The **Codex Society** is an engineering community dedicated to preserving knowledge and transforming it into practical software, automation, artificial intelligence, infrastructure and digital systems.
+A **Codex Society** é uma comunidade de engenharia dedicada a preservar conhecimento e
+transformá-lo em software, automação, inteligência artificial, infraestrutura e sistemas
+digitais.
 
-Our philosophy is simple:
+> **O conhecimento só alcança seu valor pleno quando é transformado em algo que as
+> pessoas possam usar.**
 
-> **Knowledge only reaches its full value when it is transformed into something that people can use.**
-
----
-
-# Manifesto
-
-We believe that engineering is an act of construction.
-
-Ideas have little value by themselves.
-
-Documentation without execution is incomplete.
-
-Technology changes continuously.
-
-Principles endure.
-
-The Codex Society exists to preserve technical knowledge, refine it through practice and share it so others can build upon it.
+O manifesto completo, os três pilares e as áreas de interesse estão em
+**[`docs/manifesto.md`](docs/manifesto.md)**.
 
 ---
 
-# Core Principles
+## Estado atual
 
-## Preserve
+Este repositório contém, neste momento, **documentação e identidade visual**. Ainda não
+há código de aplicação.
 
-Document knowledge so it survives individuals, projects and generations.
-
-## Build
-
-Transform ideas into software, infrastructure, automation and real-world systems.
-
-## Share
-
-Strengthen the community by openly transmitting knowledge, methods and experience.
+O que vem a seguir — landing page, site com cadastro de membros e ferramentas internas —
+está descrito em **[`docs/roadmap.md`](docs/roadmap.md)**.
 
 ---
 
-# Identity
+## Documentação
 
-The official emblem of the Codex Society represents the union between historical knowledge and contemporary engineering.
+O mapa completo está em **[`docs/README.md`](docs/README.md)**. Os pontos de entrada mais
+usados:
 
-Its symbolism is based on five central elements:
-
-- the circular seal, representing continuity and community;
-- the monolith, symbolizing permanence, robustness and disciplined engineering;
-- the `</>` mark, representing creation through software;
-- the technological ring, uniting manuscripts and modern computation;
-- abstract glyphs, representing the specialized language of technical communities.
-
-The complete symbolic description is available in:
-
-> **[`docs/HERALDICA.md`](docs/HERALDICA.md)**
-
----
-
-# Areas of Interest
-
-The Society focuses on the practical application of technology, including:
-
-- Artificial Intelligence
-- AI Agents
-- Software Engineering
-- Systems Architecture
-- Automation
-- Open Source
-- OSINT
-- Public Safety Technology
-- Knowledge Management
-- Technical Documentation
+| Quero… | Leia |
+|---|---|
+| entender o que a Sociedade defende | [`docs/manifesto.md`](docs/manifesto.md) |
+| entender o emblema e a identidade | [`docs/heraldica.md`](docs/heraldica.md) |
+| saber o significado exato de um termo | [`docs/glossario.md`](docs/glossario.md) |
+| contribuir com o repositório | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
+| conhecer os princípios de engenharia | [`docs/engenharia/principios.md`](docs/engenharia/principios.md) |
+| saber por que algo é como é | [`docs/decisoes/`](docs/decisoes/README.md) |
+| trabalhar aqui com agentes de IA | [`CLAUDE.md`](CLAUDE.md) |
 
 ---
 
-# Philosophy
+## Acesso
 
-> Preserve what matters.
->
-> Build what is useful.
->
-> Share what improves the community.
+A Codex Society é um grupo fechado. O acesso a este repositório é concedido por convite e
+é pessoal, intransferível e revogável.
 
----
+Todos os direitos são reservados — ver [`LICENSE`](LICENSE).
 
-# Repository Structure
-
-```text
-.
-├── CLAUDE.md                 # engineering principles for AI agents
-├── README.md
-├── docs/
-│   └── HERALDICA.md          # symbolic description of the emblem
-└── public/
-    └── codex-society.png     # official emblem
-```
-
-As the project evolves, additional documentation will be added under `docs/`.
+Para relatar uma vulnerabilidade, ver [`SECURITY.md`](SECURITY.md).
 
 ---
 
-# Motto
+<div align="center">
 
-## *Ex Codice, Aedificamus.*
+### *Ex Codice, Aedificamus.*
 
-> **From the codex, we build.**
+Preservar conhecimento não é o objetivo final.
 
-Knowledge preservation is not the final objective.
+**Construir a partir dele é.**
 
-Building upon that knowledge is.
+</div>
