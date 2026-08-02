@@ -36,5 +36,12 @@ Thumbs.db
 .cache/
 coverage/
 
+# TypeScript — gerados pelo Next.js a cada build
+next-env.d.ts
+*.tsbuildinfo
+
+# Vercel
+.vercel/
+
 # Claude Code local overrides
 .claude/settings.local.json

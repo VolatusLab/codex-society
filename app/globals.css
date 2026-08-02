@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+/*
+ * A paleta deriva do emblema (public/codex-society.png): bronze envelhecido
+ * sobre preto fosco. O significado de cada cor está em docs/heraldica.md e o
+ * uso na web em docs/identidade-visual.md.
+ */
+@theme {
+  --color-fundo: #0d0d0d;
+  --color-fundo-elevado: #141414;
+
+  /*
+   * Contrastes medidos sobre --color-fundo. WCAG AA exige 4.5:1 em texto
+   * normal e 3:1 em texto grande.
+   */
+  --color-bronze: #b08d57; /* 6,29:1 — usado como superfície, não como texto */
+  --color-bronze-claro: #d4b483; /* 9,86:1 */
+
+  --color-texto: #ededed; /* 16,60:1 */
+  --color-texto-suave: #a3a3a3; /* 7,70:1 */
+  --color-texto-tenue: #858585; /* 5,27:1 — era #6b6b6b, que reprovava a 3,65:1 */
+
+  --font-display: var(--fonte-display), Georgia, serif;
+  --font-corpo: var(--fonte-corpo), system-ui, sans-serif;
+  --font-mono: var(--fonte-mono), ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-fundo);
+    color: var(--color-texto);
+    font-family: var(--font-corpo);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* O foco precisa ser visível: navegação por teclado é requisito, não extra. */
+  :focus-visible {
+    outline: 2px solid var(--color-bronze-claro);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  ::selection {
+    background-color: var(--color-bronze);
+    color: var(--color-fundo);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /*
+   * Palavra em itálico serifado que destaca um trecho do título.
+   * A cor é reforço visual: o itálico já distingue o trecho sem depender dela.
+   */
+  .destaque {
+    font-style: italic;
+    color: var(--color-bronze-claro);
+  }
+
+  /*
+   * O emblema é um render sem canal alfa: o fundo preto texturizado está
+   * embutido e é mais claro que o da página, o que deixaria uma borda
+   * quadrada visível. A máscara recorta a imagem no próprio selo circular.
+   */
+  .mascara-circular {
+    -webkit-mask-image: radial-gradient(
+      circle,
+      #000 60%,
+      transparent 71%
+    );
+    mask-image: radial-gradient(circle, #000 60%, transparent 71%);
+  }
+
+  /* Rótulo miúdo e espaçado que abre cada seção. */
+  .rotulo {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--color-texto-tenue);
+  }
+
+  .botao-primario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    background-color: var(--color-bronze);
+    padding: 0.625rem 1.5rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    color: var(--color-fundo);
+    transition: background-color 200ms ease;
+  }
+
+  .botao-primario:hover {
+    background-color: var(--color-bronze-claro);
+  }
+
+  .botao-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    border: 1px solid color-mix(in srgb, var(--color-bronze) 40%, transparent);
+    padding: 0.625rem 1.5rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    color: var(--color-bronze-claro);
+    transition:
+      border-color 200ms ease,
+      background-color 200ms ease;
+  }
+
+  .botao-secundario:hover {
+    border-color: var(--color-bronze);
+    background-color: color-mix(in srgb, var(--color-bronze) 10%, transparent);
+  }
+}
