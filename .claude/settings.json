@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(set -a)",
+      "Bash(set +a)",
+      "Bash(source .env)",
+      "Bash(git:*)",
+      "Bash(gh:*)",
+      "Bash(npm:*)",
+      "Bash(npx:*)",
+      "Bash(vercel:*)",
+      "Bash(supabase:*)",
+      "PowerShell(git:*)",
+      "PowerShell(gh:*)",
+      "PowerShell(npm:*)",
+      "PowerShell(npx:*)",
+      "PowerShell(vercel:*)",
+      "PowerShell(supabase:*)"
+    ]
+  }
+}
