@@ -63,4 +63,8 @@ export const AREAS = [
     nome: "Gestão de Conhecimento",
     texto: "Transformar experiência dispersa em acervo consultável.",
   },
+  {
+    nome: "Documentação Técnica",
+    texto: "Registrar o porquê, que é a primeira informação a se perder.",
+  },
 ] as const;
