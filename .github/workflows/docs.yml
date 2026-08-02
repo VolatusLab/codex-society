@@ -1,0 +1,20 @@
+name: Documentação
+
+# A documentação é parte do produto: link quebrado é defeito, não detalhe.
+# Ver docs/engenharia/documentacao.md.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  links:
+    name: Verificar links
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verificar links relativos
+        run: .github/scripts/verificar-links.sh
