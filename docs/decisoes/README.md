@@ -17,7 +17,8 @@ quando o autor da decisão não está mais disponível.
 | [0002](0002-licenca-proprietaria.md) | Licença proprietária | Aceito | 2026-08-02 |
 | [0003](0003-fluxo-git-hibrido.md) | Fluxo Git híbrido | Aceito | 2026-08-02 |
 | [0004](0004-arquitetura-da-documentacao.md) | Arquitetura da documentação | Aceito | 2026-08-02 |
-| [0005](0005-stack-da-plataforma.md) | Stack da plataforma | Proposto | 2026-08-02 |
+| [0005](0005-stack-da-plataforma.md) | Stack da plataforma | Parcial — perguntas 3 a 6 abertas | 2026-08-02 |
+| [0006](0006-nextjs-e-vercel.md) | Next.js e Vercel para a Fase 1 | Aceito | 2026-08-02 |
 
 ---
 

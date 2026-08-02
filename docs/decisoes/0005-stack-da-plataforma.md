@@ -3,12 +3,14 @@
 - **Status:** Proposto
 - **Data:** 2026-08-02
 
-> Este ADR está **aberto**. Ele registra as perguntas e as restrições já conhecidas, não
-> uma decisão. Nenhuma tecnologia foi escolhida.
+> Este ADR está **parcialmente aberto**. Ele registra as perguntas de stack e as
+> restrições que as limitam.
 >
-> Ele deve ser fechado — com status `Aceito` e as escolhas preenchidas — **antes** da
-> primeira linha de código de aplicação, conforme a Fase 1 do
-> [roadmap](../roadmap.md).
+> As perguntas **1 e 2 foram decididas** pelo [ADR 0006](0006-nextjs-e-vercel.md) —
+> Next.js e Vercel — quando a Fase 1 forneceu requisito para elas.
+>
+> As perguntas **3 a 6 seguem abertas** e só ganham requisito real na Fase 2 do
+> [roadmap](../roadmap.md). Cada uma será fechada por seu próprio ADR.
 
 ## Contexto
 
@@ -40,18 +42,18 @@ Estas valem independentemente da tecnologia escolhida e limitam o espaço de dec
 
 ## Decisões em aberto
 
-| # | Pergunta | Depende de |
+| # | Pergunta | Situação |
 |---|---|---|
-| 1 | Framework web e modelo de renderização | Fase 1 exigir ou não conteúdo dinâmico |
-| 2 | Hospedagem e domínio | Custo e região de dados (LGPD) |
-| 3 | Autenticação: convite, e-mail, OAuth ou federada | Como membros são admitidos na prática |
-| 4 | Banco de dados e onde os dados residem | Volume e sensibilidade do cadastro |
-| 5 | Armazenamento de arquivos (se houver) | Escopo das ferramentas da Fase 3 |
-| 6 | Observabilidade e backup | Momento em que houver dado real de membro |
+| 1 | Framework web e modelo de renderização | **Decidida** — Next.js 16, [ADR 0006](0006-nextjs-e-vercel.md) |
+| 2 | Hospedagem e domínio | **Decidida em parte** — Vercel, [ADR 0006](0006-nextjs-e-vercel.md). O domínio ainda não existe |
+| 3 | Autenticação: convite, e-mail, OAuth ou federada | Aberta — depende de como Membros são admitidos na prática |
+| 4 | Banco de dados e onde os dados residem | Aberta — depende do volume e da sensibilidade do cadastro |
+| 5 | Armazenamento de arquivos (se houver) | Aberta — depende do escopo das ferramentas da Fase 3 |
+| 6 | Observabilidade e backup | Aberta — necessária quando houver dado real de Membro |
 
-A pergunta 1 pode ser respondida sozinha, na Fase 1. As demais só ganham requisito real
-na Fase 2 e podem ser adiadas sem bloquear a landing page — desde que a Fase 1 não crie
-acoplamento que force a mão delas.
+As perguntas 3 a 6 não bloqueiam a landing page e foram deliberadamente adiadas. A
+condição para isso é que a Fase 1 **não crie acoplamento** que force a mão delas — o que
+o [ADR 0006](0006-nextjs-e-vercel.md) assume como requisito explícito.
 
 ## Critérios de decisão
 
