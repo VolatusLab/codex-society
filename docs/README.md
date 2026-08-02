@@ -13,6 +13,7 @@ pergunta abaixo.
 |---|---|
 | [`manifesto.md`](manifesto.md) | Filosofia, os três pilares e áreas de interesse |
 | [`heraldica.md`](heraldica.md) | Significado de cada elemento do emblema oficial |
+| [`identidade-visual.md`](identidade-visual.md) | Como a heráldica vira interface: paleta, tipografia, uso do emblema |
 | [`glossario.md`](glossario.md) | Vocabulário oficial — termos com significado restrito aqui |
 
 ## Engenharia — *como se trabalha aqui*
@@ -62,10 +63,17 @@ codex-society/
 ├── CONTRIBUTING.md            # como contribuir
 ├── SECURITY.md                # política de segurança
 ├── LICENSE                    # licença proprietária
+├── app/                       # aplicação Next.js — a landing page
+│   ├── components/            # seções da página
+│   ├── conteudo.ts            # texto da página, derivado de docs/manifesto.md
+│   ├── globals.css            # tema: paleta e tipografia
+│   ├── layout.tsx
+│   └── page.tsx
 ├── docs/
 │   ├── README.md              # este índice
 │   ├── manifesto.md
 │   ├── heraldica.md
+│   ├── identidade-visual.md
 │   ├── glossario.md
 │   ├── arquitetura.md
 │   ├── roadmap.md
@@ -98,7 +106,11 @@ codex-society/
 **Vai escrever documentação:** [`engenharia/documentacao.md`](engenharia/documentacao.md).
 
 **Vai construir algo:** [`arquitetura.md`](arquitetura.md) →
+[`engenharia/convencoes.md`](engenharia/convencoes.md) →
 [`decisoes/0005-stack-da-plataforma.md`](decisoes/0005-stack-da-plataforma.md).
+
+**Vai mexer na aparência:** [`identidade-visual.md`](identidade-visual.md) →
+[`heraldica.md`](heraldica.md).
 
 **Agente de IA:** [`../CLAUDE.md`](../CLAUDE.md) → [`engenharia/ia.md`](engenharia/ia.md).
 

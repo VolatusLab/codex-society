@@ -103,10 +103,53 @@ reprova.
 
 ---
 
+## Código
+
+### TypeScript
+
+- Modo `strict`, com `noUncheckedIndexedAccess`, `noUnusedLocals` e
+  `noUnusedParameters`. Não afrouxe para fazer algo compilar.
+- Sem `any`. Sem `@ts-ignore` e sem `@ts-expect-error` sem comentário explicando o
+  porquê.
+- Sem `as` para forçar um tipo que não se sustenta — corrija a origem.
+
+### Componentes React
+
+- Um componente por arquivo, em `app/components/`, com nome em `PascalCase` e português:
+  `Rodape.tsx`, não `Footer.tsx`.
+- **Server Components por padrão.** `"use client"` só quando houver estado, efeito ou
+  evento do navegador — e a página atual não tem nenhum.
+- Exportação nomeada (`export function Nav()`), exceto `page.tsx` e `layout.tsx`, que o
+  Next.js exige como `default`.
+- Componente recebe dados, não os busca. O texto da página vive em `app/conteudo.ts`.
+
+### CSS
+
+- Tailwind utilitário direto no JSX.
+- Cor sempre por token do tema (`text-texto-suave`), **nunca** valor literal
+  (`text-[#a3a3a3]`). Token novo entra em `@theme`, em `app/globals.css`.
+- Padrão que se repete em três ou mais lugares vira classe em `@layer components`
+  (`.botao-primario`, `.destaque`). Abaixo disso, utilitário no lugar.
+- Toda cor de texto precisa atingir **4,5:1** de contraste — ver
+  [`../identidade-visual.md`](../identidade-visual.md).
+
+### Dependências
+
+A aplicação tem três dependências de execução: `next`, `react`, `react-dom`. Adicionar
+uma quarta exige a avaliação de [`principios.md`](principios.md) e, se for estrutural,
+um [ADR](../decisoes/README.md).
+
+Rode `npm audit` após qualquer mudança em `package.json`. O repositório está em zero
+vulnerabilidades e deve continuar assim.
+
+---
+
 ## Estrutura de diretórios
 
 ```text
 .
+├── app/                  # aplicação Next.js
+│   └── components/       # seções da página
 ├── docs/                 # documentação (ver docs/README.md)
 │   ├── engenharia/       # como se trabalha aqui
 │   └── decisoes/         # ADRs

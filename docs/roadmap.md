@@ -27,26 +27,31 @@ e por que as decisões são o que são — lendo apenas o repositório.
 
 ---
 
-## Fase 1 — Landing page
+## Fase 1 — Landing page *(entregue em parte)*
 
 Presença pública da Sociedade. Conteúdo institucional, sem área autenticada.
 
 **Escopo:**
 
-- página única, pública, com manifesto, identidade e forma de contato;
-- domínio próprio;
-- responsiva e acessível;
-- sem cadastro, sem banco de dados, sem dado pessoal armazenado.
+- [x] página única, pública, com manifesto, identidade e forma de contato
+- [x] responsiva e acessível (WCAG AA verificado em 360, 768 e 1440 px)
+- [x] sem cadastro, sem banco de dados, sem dado pessoal armazenado
+- [x] perguntas 1 e 2 do ADR 0005 fechadas pelo
+      [ADR 0006](decisoes/0006-nextjs-e-vercel.md)
+- [ ] **domínio próprio** — ainda não existe
 
-**Pré-requisito:** fechar as perguntas 1 e 2 do
-[ADR 0005](decisoes/0005-stack-da-plataforma.md) — framework e hospedagem.
+**Restrição de projeto — cumprida:** a página é inteiramente estática e não usa nenhuma
+capacidade de servidor, portanto não força as decisões de autenticação e banco da Fase 2.
 
-**Restrição de projeto:** a Fase 1 não pode criar acoplamento que force as decisões de
-autenticação e banco da Fase 2. Se a landing page exigir escolher banco de dados, o
-escopo está errado.
+**Critério de saída:** página no ar, **no domínio definitivo**, sem dependência de
+serviço não decidido.
 
-**Critério de saída:** página no ar, no domínio definitivo, sem dependência de serviço
-não decidido.
+> **A fase não fecha.** A página está publicada e funcional, mas em URL da Vercel. O
+> domínio é o único item pendente — enquanto ele não existir, o critério de saída não é
+> satisfeito e a fase permanece aberta.
+>
+> Adquirir o domínio é uma decisão sua, com custo recorrente. Nada é comprado sem
+> aprovação explícita.
 
 ---
 
@@ -63,7 +68,8 @@ não decidido.
 
 **Pré-requisito:** fechar as perguntas 3, 4 e 6 do
 [ADR 0005](decisoes/0005-stack-da-plataforma.md) — autenticação, banco de dados,
-observabilidade e backup.
+observabilidade e backup. O framework já está decidido
+([ADR 0006](decisoes/0006-nextjs-e-vercel.md)).
 
 **Restrição:** nenhum dado pessoal real é armazenado antes de a via de exclusão existir e
 funcionar. Coletar primeiro e regularizar depois não é aceitável.

@@ -34,11 +34,18 @@ O manifesto completo, os três pilares e as áreas de interesse estão em
 
 ## Estado atual
 
-Este repositório contém, neste momento, **documentação e identidade visual**. Ainda não
-há código de aplicação.
+Este repositório contém a **landing page institucional** e a documentação da Sociedade.
 
-O que vem a seguir — landing page, site com cadastro de membros e ferramentas internas —
-está descrito em **[`docs/roadmap.md`](docs/roadmap.md)**.
+A página é estática: sem cadastro, sem banco de dados, sem rastreamento e sem nenhum dado
+pessoal armazenado. O contato é por e-mail.
+
+```bash
+npm install
+npm run dev      # http://localhost:3000
+```
+
+O que vem a seguir — site com cadastro de membros e ferramentas internas — está descrito
+em **[`docs/roadmap.md`](docs/roadmap.md)**.
 
 ---
 
@@ -51,6 +58,7 @@ usados:
 |---|---|
 | entender o que a Sociedade defende | [`docs/manifesto.md`](docs/manifesto.md) |
 | entender o emblema e a identidade | [`docs/heraldica.md`](docs/heraldica.md) |
+| mexer em cor, fonte ou no emblema | [`docs/identidade-visual.md`](docs/identidade-visual.md) |
 | saber o significado exato de um termo | [`docs/glossario.md`](docs/glossario.md) |
 | contribuir com o repositório | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
 | conhecer os princípios de engenharia | [`docs/engenharia/principios.md`](docs/engenharia/principios.md) |
