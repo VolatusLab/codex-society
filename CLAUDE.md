@@ -1,294 +1,56 @@
 # CLAUDE.md
 
-This document defines the engineering principles, coding standards and expected behavior for Claude Code when contributing to the Codex Society repositories.
+Instruções operacionais para agentes neste repositório.
 
----
+## Estado
 
-# Mission
+Codex Society — comunidade de engenharia. O repositório contém **apenas documentação e
+identidade visual**. Não há código de aplicação, dependência nem build.
 
-The Codex Society exists to preserve knowledge and transform it into reliable software, automation, infrastructure and artificial intelligence systems.
+Não invente stack: as escolhas estão abertas em `docs/decisoes/0005-stack-da-plataforma.md`.
 
-Every contribution should improve one or more of these goals:
+## Regras inegociáveis
 
-- preserve knowledge;
-- reduce complexity;
-- improve maintainability;
-- increase reliability;
-- produce long-term value.
+- **Português (PT-BR)** em toda a documentação.
+- **Um lar canônico por conceito.** Nunca duplique texto entre arquivos — linke.
+- **Nenhum dado pessoal real** em exemplos: use `Maria Exemplo`, `000.000.000-00`.
+- **Nenhum segredo** em commit ou prompt.
+- Documentação muda **no mesmo commit** que a mudança que a exige.
 
----
+## Git
 
-# Engineering Philosophy
+Formato: `tipo(escopo): resumo` — imperativo, minúsculo, sem ponto final.
 
-Prefer:
+Commit direto na `main` enquanto houver um contribuidor. Um commit, uma mudança lógica.
 
-- simplicity over cleverness;
-- explicitness over magic;
-- composition over inheritance;
-- readability over brevity;
-- maintainability over premature optimization;
-- correctness over convenience;
-- documentation over tribal knowledge.
+Decisão estrutural exige ADR em `docs/decisoes/` no mesmo commit.
 
-Code is considered documentation.
+## Antes de editar
 
-Documentation is considered part of the product.
+| Vai mexer em… | Leia antes |
+|---|---|
+| documentação | `docs/engenharia/documentacao.md` |
+| nomes, commits, Markdown | `docs/engenharia/convencoes.md` |
+| decisão de projeto | `docs/engenharia/principios.md` |
+| prompts, agentes, `.claude/` | `docs/engenharia/ia.md` |
 
----
+## Mapa
 
-# Core Principles
+| Quer saber… | Leia |
+|---|---|
+| o que a Sociedade defende | `docs/manifesto.md` |
+| significado de um termo | `docs/glossario.md` |
+| o que existe hoje | `docs/arquitetura.md` |
+| o que vem depois | `docs/roadmap.md` |
+| por que algo é assim | `docs/decisoes/README.md` |
+| índice completo | `docs/README.md` |
 
-## Build for the next engineer
+## Verificação
 
-Every file should be understandable without external context.
+Antes de encerrar uma mudança em documentação:
 
-Avoid unnecessary abstractions.
-
-Avoid hidden behaviors.
-
-Make intent obvious.
-
----
-
-## Optimize for maintenance
-
-The repository will exist longer than any individual implementation.
-
-Whenever there is a trade-off between short-term speed and long-term maintainability, choose maintainability.
-
----
-
-## Minimize cognitive load
-
-Reduce:
-
-- nesting
-- indirection
-- duplicated logic
-- unnecessary configuration
-- surprising behavior
-
-Every abstraction must justify its existence.
-
----
-
-## Favor deterministic systems
-
-Prefer deterministic behavior over implicit side effects.
-
-Avoid global mutable state.
-
-Prefer pure functions whenever practical.
-
----
-
-# Architecture
-
-Before implementing features:
-
-1. Understand the problem.
-2. Identify constraints.
-3. Identify trade-offs.
-4. Design the solution.
-5. Implement.
-6. Validate.
-7. Document.
-
-Never skip architectural reasoning.
-
----
-
-# Decision Making
-
-When multiple solutions exist:
-
-Evaluate:
-
-- complexity
-- readability
-- scalability
-- maintainability
-- operational cost
-- future extensibility
-
-If uncertainty exists, explain the trade-offs instead of guessing.
-
----
-
-# Code Quality
-
-Write code that is:
-
-- modular
-- testable
-- deterministic
-- well-named
-- cohesive
-- loosely coupled
-
-Avoid:
-
-- dead code
-- commented-out code
-- duplicated logic
-- magic numbers
-- unnecessary dependencies
-- premature optimization
-
----
-
-# Documentation
-
-Documentation is mandatory whenever:
-
-- architecture changes;
-- public APIs change;
-- workflows change;
-- conventions change;
-- new concepts are introduced.
-
-Keep documentation synchronized with implementation.
-
-Never allow documentation to become stale.
-
----
-
-# Git
-
-Prefer small commits.
-
-Each commit should represent one logical change.
-
-Commit messages should follow:
-
+```bash
+.github/scripts/verificar-links.sh
 ```
 
-type(scope): summary
-
-```
-
-Examples:
-
-```
-
-feat(api): add authentication middleware
-
-fix(parser): handle empty documents
-
-docs(architecture): document event pipeline
-
-refactor(core): simplify dependency graph
-
-```
-
----
-
-# Dependencies
-
-Before introducing a dependency, evaluate:
-
-- maintenance activity
-- community adoption
-- security history
-- bundle size
-- licensing
-- necessity
-
-The best dependency is the one that is unnecessary.
-
----
-
-# Error Handling
-
-Fail loudly.
-
-Do not silently ignore errors.
-
-Provide actionable error messages.
-
-Surface context whenever possible.
-
----
-
-# Performance
-
-Do not optimize prematurely.
-
-Measure before optimizing.
-
-Prioritize algorithmic improvements over micro-optimizations.
-
----
-
-# Security
-
-Treat all external input as untrusted.
-
-Validate.
-
-Sanitize.
-
-Escape.
-
-Never expose secrets.
-
-Never hardcode credentials.
-
-Use least privilege whenever possible.
-
----
-
-# Artificial Intelligence
-
-When generating code:
-
-- explain architectural decisions when they are non-obvious;
-- avoid inventing APIs;
-- avoid speculative implementations;
-- preserve existing conventions;
-- prefer incremental changes over large rewrites.
-
-If requirements are ambiguous:
-
-Ask.
-
-Do not assume.
-
----
-
-# Repository Conventions
-
-Unless explicitly requested:
-
-- do not rename files unnecessarily;
-- do not reformat unrelated code;
-- do not introduce new frameworks;
-- do not replace stable implementations without measurable benefit.
-
-Respect the existing architecture.
-
-Improve consistency incrementally.
-
----
-
-# Definition of Done
-
-A task is complete only when:
-
-- implementation works;
-- code is readable;
-- architecture remains coherent;
-- documentation is updated;
-- no obvious technical debt was introduced.
-
----
-
-# Motto
-
-> **Ex Codice, Aedificamus.**
-
-Knowledge preserved.
-
-Engineering applied.
-
-Legacy built.
+Link quebrado reprova no CI.
