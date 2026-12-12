@@ -1,7 +1,11 @@
 # Como contribuir
 
-Este repositório é fechado. Contribuições vêm de Membros da Codex Society com acesso
-concedido pelo Fundador.
+Este repositório é **público**, sob licença MIT
+([ADR 0007](docs/decisoes/0007-abertura-publica-licenca-mit.md)). Contribuições
+externas são bem-vindas por Pull Request. A Sociedade em si continua fechada, com
+admissão por convite — contribuir aqui não é o mesmo que ingressar nela.
+
+Ao participar, você concorda com o [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 
 Antes do primeiro commit, leia:
 
@@ -13,12 +17,13 @@ Antes do primeiro commit, leia:
 
 ## Antes de começar
 
-**Cessão de direitos.** Toda contribuição enviada a este repositório é cedida ao titular
-do copyright e passa a valer sob os termos da [`LICENSE`](LICENSE). Ao abrir um Pull
-Request ou fazer commit, você concorda com isso.
+**Licença da contribuição.** Este projeto é distribuído sob a licença MIT
+([`LICENSE`](LICENSE)). Ao enviar uma contribuição, você a licencia sob os mesmos
+termos e declara que tem o direito de fazê-lo. Você mantém o copyright da sua
+contribuição — não há cessão de direitos.
 
-**Não envie o que não é seu.** Código de terceiro só entra com licença compatível e
-atribuição registrada.
+**Não envie o que não é seu.** Código de terceiro só entra com licença compatível com
+a MIT e atribuição registrada.
 
 ---
 
@@ -26,6 +31,10 @@ atribuição registrada.
 
 O fluxo é **híbrido** e depende do número de contribuidores com acesso de escrita
 ([ADR 0003](docs/decisoes/0003-fluxo-git-hibrido.md)).
+
+**Quem não tem acesso de escrita** contribui por fork: faça fork do repositório, crie
+uma branch `tipo/descricao-curta`, e abra um Pull Request contra a `main`. Quem mantém
+o repositório revisa, pede ajustes se necessário e faz o merge.
 
 ### Regime atual — um contribuidor
 
@@ -58,7 +67,8 @@ escrita**, antes do primeiro commit dele.
 
 Quem concede o acesso executa, na mesma sessão:
 
-1. comunicar ao novo Membro a cláusula de cessão de direitos acima;
+1. comunicar ao novo Membro que as contribuições entram sob a licença MIT, sem cessão
+   de direitos;
 2. verificar se a proteção de branch está disponível (ver abaixo) e, se estiver,
    proteger a `main` contra push direto, exigindo Pull Request com ao menos uma aprovação
    e a verificação de documentação verde antes do merge;
@@ -67,11 +77,14 @@ Quem concede o acesso executa, na mesma sessão:
 4. atualizar o [ADR 0003](docs/decisoes/0003-fluxo-git-hibrido.md) com a data efetiva da
    migração.
 
-> **Proteção de branch exige plano pago.** Em repositório privado, o GitHub só permite
-> proteger branches com plano Pro ou em organização com plano equivalente — a API
-> responde `HTTP 403` na conta atual. Enquanto essa condição não for satisfeita, a regra
-> depende de disciplina, não de bloqueio técnico. Detalhes na
-> [correção do ADR 0003](docs/decisoes/0003-fluxo-git-hibrido.md).
+> **Proteção de branch.** Enquanto o repositório era privado, proteger a `main` exigia
+> plano pago — a API respondia `HTTP 403` na conta atual, como registra a
+> [correção do ADR 0003](docs/decisoes/0003-fluxo-git-hibrido.md). Com o repositório
+> público ([ADR 0007](docs/decisoes/0007-abertura-publica-licenca-mit.md)), a proteção
+> está disponível sem plano pago e deve impedir push forçado e exclusão da `main` e
+> exigir as verificações automáticas verdes, sem bloquear o mantenedor único. No
+> regime de dois ou mais contribuidores com escrita, ela passa a exigir também Pull
+> Request com ao menos uma aprovação.
 
 ---
 

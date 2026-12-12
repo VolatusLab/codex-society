@@ -45,8 +45,13 @@ compactar a redação.
 
 ### Permissões
 
-`.claude/settings.json` pré-autoriza ferramentas de uso rotineiro (`git`, `gh`, `npm`,
-`npx`) para evitar interrupção a cada comando.
+`.claude/settings.json` pré-autoriza apenas comandos específicos e de baixo risco —
+leitura do Git (`status`, `diff`, `log`, `show`), `npm run lint`, `npm run build`,
+`npm run dev` e a verificação de links. Comandos de provedor (`gh`, `vercel`,
+`supabase`), carregamento de `.env` e curingas amplos não são pré-autorizados: desde a
+abertura pública do repositório
+([ADR 0007](../decisoes/0007-abertura-publica-licenca-mit.md)), essa configuração também
+é lida por qualquer visitante, e permissão ampla aqui é superfície pública.
 
 Ao adicionar uma permissão, prefira o comando específico ao curinga amplo, e nunca
 pré-autorize comandos destrutivos ou irreversíveis. Aprovar caso a caso é barato;

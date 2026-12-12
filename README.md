@@ -1,14 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:020617&height=200&section=header&text=Codex%20Society&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Arquitetura%20de%20Ecossistemas%20%7C%20Desenvolvimento%20AI-Native%20%7C%20OSINT&descSize=16&descAlignY=58&descColor=94a3b8" width="100%" />
+<img src="public/codex-society.png" alt="Emblema oficial da Codex Society" width="320" />
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&width=760&lines=Ex+Codice,+Aedificamus.;Conhecimento+preservado.+Engenharia+aplicada.;Preservar.+Construir.+Compartilhar." alt="Typing SVG" />
-</a>
+**Ex Codice, Aedificamus.**
 
-<br>
-
-**Conhecimento preservado • Engenharia aplicada • Legado construído**
+*Conhecimento preservado • Engenharia aplicada • Legado construído*
 
 </div>
 
@@ -39,9 +35,16 @@ Este repositório contém a **landing page institucional** e a documentação da
 A página é estática: sem cadastro, sem banco de dados, sem rastreamento e sem nenhum dado
 pessoal armazenado. O contato é por e-mail.
 
+### Como rodar
+
+Pré-requisitos: **Node.js 20.9 ou superior** e npm.
+
 ```bash
 npm install
-npm run dev      # http://localhost:3000
+npm run dev      # desenvolvimento, em http://localhost:3000
+npm run build    # build de produção
+npm run start    # serve o build de produção
+npm run lint     # ESLint
 ```
 
 O que vem a seguir — site com cadastro de membros e ferramentas internas — está descrito
@@ -67,12 +70,21 @@ usados:
 
 ---
 
-## Acesso
+## Acesso e licença
 
-A Codex Society é um grupo fechado. O acesso a este repositório é concedido por convite e
-é pessoal, intransferível e revogável.
+Este repositório é **público** e o seu conteúdo é distribuído sob a **licença MIT** — ver
+[`LICENSE`](LICENSE). Contribuições externas são bem-vindas por Pull Request; o fluxo
+está em [`CONTRIBUTING.md`](CONTRIBUTING.md) e a conduta esperada, no
+[`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 
-Todos os direitos são reservados — ver [`LICENSE`](LICENSE).
+A **Sociedade**, por sua vez, é um grupo fechado: a admissão de Membros é por convite e
+não há inscrição aberta. Abrir o repositório não abre o grupo — são fronteiras
+diferentes, registradas no
+[ADR 0007](docs/decisoes/0007-abertura-publica-licenca-mit.md).
+
+A licença MIT não concede direito de marca: o nome "Codex Society", o lema
+*Ex Codice, Aedificamus* e o emblema identificam a Sociedade e não devem ser usados para
+identificar outros projetos, produtos ou grupos.
 
 Para relatar uma vulnerabilidade, ver [`SECURITY.md`](SECURITY.md).
 

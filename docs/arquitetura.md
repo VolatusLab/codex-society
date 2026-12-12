@@ -53,6 +53,9 @@ Comandos: `npm run dev`, `npm run build`, `npm run lint`.
 
 - `.github/workflows/docs.yml` — verifica que todo link relativo da documentação aponta
   para um arquivo existente.
+- `.github/workflows/ci.yml` — lint e build em todo push e Pull Request.
+- `.github/dependabot.yml` — propõe atualizações de dependência por Pull Request, para
+  revisão humana.
 
 ---
 
@@ -62,14 +65,17 @@ Decorrem do que a Sociedade é e valem para qualquer implementação futura.
 
 ### Fronteira entre público e fechado
 
-A landing page é pública. Tudo o mais é fechado.
+A landing page e este repositório são públicos
+([ADR 0007](decisoes/0007-abertura-publica-licenca-mit.md)). A Sociedade e a futura
+área de Membros são fechadas.
 
 Essa fronteira precisa ser **explícita na arquitetura** — separação clara entre o que é
 servido a qualquer visitante e o que exige autenticação. Não pode ser resultado emergente
 de regras de rota espalhadas.
 
-Hoje a fronteira é trivial: tudo é público, porque só existe a landing page. A Fase 2 é
-que a torna real.
+Hoje a fronteira é trivial: tudo o que existe é público, porque só existe a landing
+page e a documentação. A Fase 2 é que a torna real — e dado de Membro nunca vive neste
+repositório público.
 
 ### Acesso por convite
 
@@ -77,7 +83,8 @@ Não há auto-cadastro aberto. Um **Membro** existe porque foi admitido
 ([glossário](glossario.md)).
 
 Todo modelo de autenticação considerado precisa suportar admissão controlada e
-**revogação** — o acesso é revogável por definição ([`LICENSE`](../LICENSE), cláusula 3).
+**revogação** — o acesso de Membro e o acesso de escrita ao repositório são revogáveis
+por definição.
 
 ### Dados pessoais e LGPD
 
@@ -106,11 +113,12 @@ identificável.
 A documentação vive no repositório e muda no mesmo commit que a implementação
 ([ADR 0004](decisoes/0004-arquitetura-da-documentacao.md)).
 
-### Licença proprietária
+### Licença MIT
 
-Dependências precisam ter licença compatível com distribuição fechada
-([ADR 0002](decisoes/0002-licenca-proprietaria.md)). Copyleft forte exige avaliação antes
-da adoção.
+O repositório é público e distribuído sob a licença MIT
+([ADR 0007](decisoes/0007-abertura-publica-licenca-mit.md)). Dependências precisam ter
+licença compatível com essa distribuição. Copyleft forte exige avaliação antes da
+adoção.
 
 ---
 

@@ -13,6 +13,7 @@ divergirem, o manifesto é a fonte canônica — a mesma relação que
 | Canal | Função | Quem alcança |
 |---|---|---|
 | Site institucional | Apresenta a Sociedade a quem chega de fora | Qualquer visitante |
+| Repositório no GitHub | Código e documentação, públicos sob licença MIT | Qualquer visitante |
 | E-mail | Única via de solicitação de convite | Qualquer visitante |
 | Grupo no WhatsApp | Conversa entre Membros | Fechado |
 
@@ -29,8 +30,10 @@ não estejam nesta tabela não representam a Sociedade.
 O grupo é um canal. Quem pertence à Sociedade é **Membro**, e o conjunto de Membros ativos
 é o **Grupo Seleto** — ambos definidos no [glossário](glossario.md).
 
-A distinção tem consequência prática: estar no grupo não concede acesso a repositórios ou
-ferramentas, e sair do grupo não revoga a condição de Membro.
+A distinção tem consequência prática: estar no grupo não concede acesso de escrita a
+repositórios nem acesso a ferramentas internas, e sair do grupo não revoga a condição
+de Membro. Contribuir no repositório público também não concede a condição de
+Membro.
 
 ---
 

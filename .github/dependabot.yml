@@ -1,0 +1,16 @@
+# Atualizações de dependência propostas por Pull Request, para revisão humana.
+# Ver SECURITY.md — dependência nova ou atualizada é avaliada antes do merge.
+
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5

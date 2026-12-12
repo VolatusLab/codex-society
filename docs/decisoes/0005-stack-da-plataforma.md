@@ -35,8 +35,9 @@ Estas valem independentemente da tecnologia escolhida e limitam o espaço de dec
   mais do que flexibilidade. Serviço gerenciado tende a ganhar de infraestrutura própria.
 - **Landing page é pública, o restante não.** A fronteira entre conteúdo público e área
   autenticada precisa ser explícita na arquitetura, não emergente.
-- **Licença proprietária** ([ADR 0002](0002-licenca-proprietaria.md)). Dependências com
-  licença copyleft forte precisam ser avaliadas antes da adoção.
+- **Licença MIT** ([ADR 0007](0007-abertura-publica-licenca-mit.md), que substituiu o
+  ADR 0002). Dependências com licença copyleft forte precisam ser avaliadas antes da
+  adoção, por compatibilidade com a distribuição sob MIT.
 - **Documentação versiona com o código** ([ADR 0004](0004-arquitetura-da-documentacao.md)).
   A stack não pode exigir que a documentação viva fora do repositório.
 

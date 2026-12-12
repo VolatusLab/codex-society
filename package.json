@@ -1,7 +1,20 @@
 {
   "name": "codex-society",
   "version": "0.1.0",
+  "description": "Codex Society — landing page institucional e documentação da Sociedade. Ex Codice, Aedificamus.",
+  "license": "MIT",
+  "author": "Codex Society — VolatusLab",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VolatusLab/codex-society.git"
+  },
+  "bugs": {
+    "url": "https://github.com/VolatusLab/codex-society/issues"
+  },
   "private": true,
+  "engines": {
+    "node": ">=20.9"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

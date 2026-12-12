@@ -18,7 +18,8 @@ Estabelecer identidade, princípios e documentação antes do código.
 - [x] Identidade visual e heráldica documentadas
 - [x] Manifesto e pilares registrados
 - [x] Princípios de engenharia, convenções e padrão de documentação
-- [x] Licença proprietária
+- [x] Licença proprietária — substituída pela abertura pública sob MIT
+      ([ADR 0007](decisoes/0007-abertura-publica-licenca-mit.md), 2026-12-12)
 - [x] Registro de decisões (ADR) em funcionamento
 - [x] Instruções operacionais para agentes de IA
 
@@ -105,8 +106,11 @@ ela não é construída.
 
 Registrado para evitar rediscussão:
 
-- **Abertura do código ao público.** Exige novo ADR, não decisão informal
-  ([ADR 0002](decisoes/0002-licenca-proprietaria.md)).
+- **Abertura de ferramentas internas e de dado de Membro.** O repositório foi aberto ao
+  público sob licença MIT por decisão registrada no
+  [ADR 0007](decisoes/0007-abertura-publica-licenca-mit.md). Isso não se estende
+  automaticamente a ferramentas internas, e dado de Membro nunca vive em repositório
+  público.
 - **Documentação bilíngue.** Reconsiderável apenas se houver público externo real
   ([ADR 0001](decisoes/0001-idioma-pt-br.md)).
 - **Crescimento do grupo por adesão aberta.** A Sociedade é fechada por convite; isso é

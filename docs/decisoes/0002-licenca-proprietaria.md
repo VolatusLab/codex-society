@@ -1,6 +1,6 @@
 # 0002 — Licença proprietária
 
-- **Status:** Aceito
+- **Status:** Substituído por [0007](0007-abertura-publica-licenca-mit.md)
 - **Data:** 2026-08-02
 
 ## Contexto

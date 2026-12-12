@@ -2,7 +2,7 @@
 name: Proposta
 about: Sugerir uma funcionalidade, ferramenta ou mudança de convenção
 title: 'feat: '
-labels: proposta
+labels: enhancement
 ---
 
 ## Problema

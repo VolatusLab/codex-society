@@ -47,7 +47,8 @@ Distinto de **Codex Society**, que é a comunidade.
 Pessoa que recebeu convite para ingressar na Sociedade e ainda não teve o acesso
 efetivado.
 
-Não é Membro e não possui acesso a repositórios ou ferramentas.
+Não é Membro e não possui acesso de escrita a repositórios nem acesso a ferramentas
+internas.
 
 ---
 
@@ -90,8 +91,9 @@ Ver [`manifesto.md`](manifesto.md).
 
 Pessoa admitida na Codex Society, com acesso concedido pelo Fundador.
 
-O acesso é pessoal, intransferível e revogável, conforme [`LICENSE`](../LICENSE),
-cláusula 3.
+O acesso de Membro e o acesso de escrita ao repositório são pessoais, intransferíveis
+e revogáveis. O conteúdo do repositório, por sua vez, é público sob licença MIT
+([ADR 0007](decisoes/0007-abertura-publica-licenca-mit.md)).
 
 Quando o site tiver cadastro, **Membro** é a entidade que representa essa pessoa no
 sistema — e deve usar este nome, não "usuário", "user" ou "conta".

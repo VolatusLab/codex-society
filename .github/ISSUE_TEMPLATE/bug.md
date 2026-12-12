@@ -2,7 +2,7 @@
 name: Defeito
 about: Algo está incorreto, quebrado ou inconsistente
 title: 'fix: '
-labels: defeito
+labels: bug
 ---
 
 ## O que acontece
@@ -25,4 +25,4 @@ labels: defeito
 ---
 
 <!-- Vulnerabilidade de segurança NÃO se reporta por issue.
-     Issues são visíveis a todos os Membros — siga SECURITY.md. -->
+     Este repositório é público — siga SECURITY.md. -->

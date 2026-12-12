@@ -148,8 +148,8 @@ A política de divulgação de vulnerabilidades está em [`SECURITY.md`](../../S
 Antes de introduzir uma dependência, avalie atividade de manutenção, adoção,
 histórico de segurança, tamanho, licença e — antes de tudo — necessidade.
 
-Verifique a compatibilidade da licença com o
-[ADR 0002](../decisoes/0002-licenca-proprietaria.md).
+Verifique a compatibilidade da licença com a distribuição sob MIT
+([ADR 0007](../decisoes/0007-abertura-publica-licenca-mit.md)).
 
 > A melhor dependência é a que não é necessária.
 

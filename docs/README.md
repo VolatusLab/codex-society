@@ -50,7 +50,8 @@ pergunta abaixo.
 | [`../AGENTS.md`](../AGENTS.md) | Ponteiro para o `CLAUDE.md` |
 | [`../CONTRIBUTING.md`](../CONTRIBUTING.md) | Fluxo de trabalho, commits e checklist de envio |
 | [`../SECURITY.md`](../SECURITY.md) | Relato de vulnerabilidades e regras permanentes |
-| [`../LICENSE`](../LICENSE) | Licença proprietária |
+| [`../LICENSE`](../LICENSE) | Licença MIT |
+| [`../CODE_OF_CONDUCT.md`](../CODE_OF_CONDUCT.md) | Código de conduta de quem participa |
 
 ---
 
@@ -63,7 +64,8 @@ codex-society/
 ├── AGENTS.md                  # ponteiro para CLAUDE.md
 ├── CONTRIBUTING.md            # como contribuir
 ├── SECURITY.md                # política de segurança
-├── LICENSE                    # licença proprietária
+├── LICENSE                    # licença MIT
+├── CODE_OF_CONDUCT.md         # código de conduta
 ├── app/                       # aplicação Next.js — a landing page
 │   ├── components/            # seções da página
 │   ├── conteudo.ts            # texto da página, derivado de docs/manifesto.md

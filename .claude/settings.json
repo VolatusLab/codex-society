@@ -1,21 +1,19 @@
 {
   "permissions": {
     "allow": [
-      "Bash(set -a)",
-      "Bash(set +a)",
-      "Bash(source .env)",
-      "Bash(git:*)",
-      "Bash(gh:*)",
-      "Bash(npm:*)",
-      "Bash(npx:*)",
-      "Bash(vercel:*)",
-      "Bash(supabase:*)",
-      "PowerShell(git:*)",
-      "PowerShell(gh:*)",
-      "PowerShell(npm:*)",
-      "PowerShell(npx:*)",
-      "PowerShell(vercel:*)",
-      "PowerShell(supabase:*)"
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "Bash(npm run lint)",
+      "Bash(npm run build)",
+      "Bash(npm run dev)",
+      "Bash(.github/scripts/verificar-links.sh)",
+      "PowerShell(git status:*)",
+      "PowerShell(git diff:*)",
+      "PowerShell(git log:*)",
+      "PowerShell(npm run lint)",
+      "PowerShell(npm run build)"
     ]
   }
 }

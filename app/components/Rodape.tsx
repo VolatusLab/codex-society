@@ -11,7 +11,7 @@ export function Rodape() {
         </p>
 
         <p className="text-xs text-texto-tenue">
-          © {ANO} Codex Society — VolatusLab. Todos os direitos reservados.
+          © {ANO} Codex Society — VolatusLab. Código sob licença MIT.
         </p>
 
         <a

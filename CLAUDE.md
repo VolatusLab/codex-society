@@ -1,11 +1,10 @@
 # CLAUDE.md
 
-Instruções operacionais para agentes neste repositório.
-
 ## Estado
 
-Codex Society — comunidade de engenharia. O repositório contém a **landing page
-institucional** e a documentação da Sociedade.
+Codex Society — comunidade de engenharia, fechada por convite. O repositório é
+**público, sob licença MIT** (ADR 0007) e contém a **landing page institucional** e a
+documentação da Sociedade. Tudo aqui é público desde o commit.
 
 Não há autenticação, banco de dados nem dado de Membro. A página é estática; o contato é
 `mailto:`. Autenticação e banco seguem abertos em
